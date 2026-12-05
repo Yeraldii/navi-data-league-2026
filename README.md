@@ -9,6 +9,8 @@ clientes recibirá al menos un desembolso de crédito de consumo en octubre, en 
 
 **MVP:** https://radar-demanda.replit.app. Funciona en computadora y en celular.
 
+**Presentación final:** [`presentacion/index.html`](presentacion/index.html), con el video demo de 4 minutos en [`presentacion/navi_demo_4min_v2.mp4`](presentacion/navi_demo_4min_v2.mp4). Descarga la carpeta, abre `index.html` en el navegador, pulsa F para pantalla completa y usa las flechas para avanzar.
+
 ---
 
 ## Métrica
