@@ -13,21 +13,19 @@ clientes recibirá al menos un desembolso de crédito de consumo en octubre, en 
 
 ## Métrica
 
-| | MAE privado (Kaggle) | MAE público (Kaggle) |
+**MAE privado 0.004168 · MAE público 0.008216**: el que reproduce este código.
+
+| Envío en Kaggle | MAE privado | MAE público |
 |---|---|---|
-| Envío elegido en Kaggle (equipo Navi, 1.er puesto del ranking privado) | **0.004308** | 0.008466 |
+| **B-19 · este repositorio** (`resultados/envio_B19_nivel19.9.csv`) | **0.004168** | **0.008216** |
+| Envío elegido al cierre: modelo B, 46 variables (1.er puesto del ranking privado) | 0.004308 | 0.008466 |
 
-Este repositorio entrega **B-19**: el mismo modelo de ese envío, simplificado de 46 a **19 variables explicables**,
-con la misma receta y los mismos hiperparámetros. Lo simplificamos para que un gerente pueda entenderlo y usarlo.
+B-19 es el mismo modelo del envío ganador, simplificado de 46 a **19 variables explicables** con la misma receta y los
+mismos hiperparámetros. Lo subimos a Kaggle después del cierre para tener su métrica exacta, y mejoró en las dos
+tablas.
 
-- **Frente al envío elegido,** las tasas de B-19 cambian en promedio **0.056 puntos porcentuales** por perfil (como
-  máximo 0.156 pp, en P20) y el orden de los perfiles es idéntico. El detalle está en
-  [`resultados/comparacion_vs_envio_kaggle.csv`](resultados/comparacion_vs_envio_kaggle.csv).
-- **Cuánto puede moverse la métrica.** El MAE de dos envíos no puede diferir más que la diferencia promedio entre sus
-  tasas en los 14 perfiles privados. Por eso el MAE privado de B-19 queda, como máximo, a **±0.00075** de 0.004308.
-  Consultamos con la organización, y una variación así es aceptable.
-- **El código es reproducible bit a bit.** Corrido con los mismos datos, genera exactamente
-  [`resultados/envio_B19_nivel19.9.csv`](resultados/envio_B19_nivel19.9.csv), con la huella `2950b50eb0ef3761`.
+**El código es reproducible bit a bit.** `python src/modelo_b19.py --datos ./data --salida ./salida` genera
+exactamente el archivo que se subió a Kaggle, con la huella `2950b50eb0ef3761`. Mismo archivo, misma métrica: 0.004168.
 
 ---
 
