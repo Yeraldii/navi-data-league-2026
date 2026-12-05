@@ -1,0 +1,20 @@
+,familia,descripcion,abs_shap,pct
+T_PREV,1. Movimiento reciente,Sacó un crédito en el sistema durante el mes del corte (1/0),0.4501,22.1
+PROM_INC_RCC_ULT60M,2. Apetito de crédito (historia),"Incremento promedio de deuda en el sistema, últimos 60 meses",0.2065,10.1
+NROENT_DIR_CONSUMO_RCC_3M,3. Multibancarización y tarjetas,"N.º de entidades con deuda de consumo, últimos 3 meses",0.1935,9.5
+MTOUSO_TARJETA_RCC,3. Multibancarización y tarjetas,Monto usado de tarjetas de crédito en el sistema (S/),0.1772,8.7
+CUOTAS_RESTANTES_APROX,5. Momento del crédito,Cuotas que le faltan pagar del crédito vigente (aprox.),0.1101,5.4
+NRO_MESES_ACTIVO_ENT_ULT60M,6. Relación con el banco,"Meses con crédito activo en el banco, últimos 60",0.1013,5.0
+NRO_DESEMBOLSOS_ENT_ULT60M,2. Apetito de crédito (historia),"N.º de desembolsos en el banco, últimos 60 meses",0.0948,4.7
+SALCAP_TOT_RCC,4. Deuda,Deuda total en el sistema financiero (S/),0.0908,4.5
+MESES_VIG_CREORI_MIN,5. Momento del crédito,Meses de vigencia del crédito original,0.0757,3.7
+DIST_SOW_BORDE,6. Relación con el banco,Cercanía a cambiar de columna (puntos de % de deuda al borde de su celda),0.0744,3.7
+SALDO_CONVENIO_PROM_RCC_ULT12M,4. Deuda,"Saldo promedio de créditos por convenio, últimos 12 meses (S/)",0.0639,3.1
+MONTO_DESEMBOLSADO_ENT,2. Apetito de crédito (historia),Monto total desembolsado por el banco (S/),0.0602,3.0
+EDAD,7. Perfil del cliente,Edad (años),0.0601,2.9
+ANTIGUEDAD_SF,7. Perfil del cliente,Antigüedad en el sistema financiero (meses),0.0595,2.9
+AVANCE_MONTO_MAX,5. Momento del crédito,% del monto del crédito ya amortizado,0.0506,2.5
+DELTA_NROENT_TOT_RCC,1. Movimiento reciente,Cambio en el n.º de entidades con deuda vs. el mes anterior,0.0463,2.3
+DELTA_SALCAP_TOT_RCC,1. Movimiento reciente,Cambio de la deuda total en el sistema vs. el mes anterior (S/),0.0445,2.2
+CONSUMO_DEUDA,4. Deuda,Proporción de la deuda que es de consumo,0.0398,2.0
+RATIOSALDO_RCC_3M,1. Movimiento reciente,Variación del saldo en el sistema en los últimos 3 meses,0.0371,1.8

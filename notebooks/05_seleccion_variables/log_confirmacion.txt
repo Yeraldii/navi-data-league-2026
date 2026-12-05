@@ -1,0 +1,9 @@
+Semillas [9000, 9001, 9002, 9003, 9004] | candidatos ['B46', 'D16+AV+MV+CD+ED@0.7', 'CUR-ATR+SOW@0.7']
+  B46       (46 vars): normales 0.00760 | may→jun 0.01031 | jul→ago 0.00489 | shock 0.01828 | Gini 0.4615 | 189 s
+  D16+AV+MV+CD+ED@0.7 (20 vars): normales 0.00768 | may→jun 0.01045 | jul→ago 0.00490 | shock 0.01846 | Gini 0.4588 | 324 s
+  CUR-ATR+SOW@0.7 (19 vars): normales 0.00774 | may→jun 0.01057 | jul→ago 0.00491 | shock 0.01841 | Gini 0.4585 | 474 s
+
+           candidato  n_vars  MAE_05→06  gini_05→06  MAE_06→07  gini_06→07  MAE_07→08  gini_07→08  normales   shock  gini_prom  Δnormales_vs_B  Δshock_vs_B
+                B46      46    0.01031     0.42257    0.01828     0.47782    0.00489     0.48402   0.00760 0.01828    0.46147         0.00000      0.00000
+D16+AV+MV+CD+ED@0.7      20    0.01045     0.41952    0.01846     0.47466    0.00490     0.48212   0.00768 0.01846    0.45877         0.00007      0.00018
+    CUR-ATR+SOW@0.7      19    0.01057     0.41795    0.01841     0.47286    0.00491     0.48455   0.00774 0.01841    0.45845         0.00014      0.00013

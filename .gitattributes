@@ -1,0 +1,3 @@
+# Los CSV de resultados se guardan tal cual, para compararlos byte a byte
+*.csv -text
+*.db binary

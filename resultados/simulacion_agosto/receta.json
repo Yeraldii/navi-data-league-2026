@@ -1,0 +1,67 @@
+{
+  "modelo": "B-19",
+  "familias": {
+    "1. Movimiento reciente": [
+      "T_PREV",
+      "DELTA_NROENT_TOT_RCC",
+      "DELTA_SALCAP_TOT_RCC",
+      "RATIOSALDO_RCC_3M"
+    ],
+    "2. Apetito de crédito (historia)": [
+      "PROM_INC_RCC_ULT60M",
+      "NRO_DESEMBOLSOS_ENT_ULT60M",
+      "MONTO_DESEMBOLSADO_ENT"
+    ],
+    "3. Multibancarización y tarjetas": [
+      "NROENT_DIR_CONSUMO_RCC_3M",
+      "MTOUSO_TARJETA_RCC"
+    ],
+    "4. Deuda": [
+      "SALCAP_TOT_RCC",
+      "CONSUMO_DEUDA",
+      "SALDO_CONVENIO_PROM_RCC_ULT12M"
+    ],
+    "5. Momento del crédito": [
+      "CUOTAS_RESTANTES_APROX",
+      "AVANCE_MONTO_MAX",
+      "MESES_VIG_CREORI_MIN"
+    ],
+    "6. Relación con el banco": [
+      "NRO_MESES_ACTIVO_ENT_ULT60M",
+      "DIST_SOW_BORDE"
+    ],
+    "7. Perfil del cliente": [
+      "EDAD",
+      "ANTIGUEDAD_SF"
+    ]
+  },
+  "params": {
+    "w_julio": 0.06608691459110268,
+    "decay": 0.9622431980853209,
+    "learning_rate": 0.08795875458404717,
+    "n_estimators": 1249,
+    "max_depth": 4,
+    "min_child_weight": 278.82647707854187,
+    "subsample": 0.9186802498950372,
+    "colsample_bytree": 0.7,
+    "reg_alpha": 0.0010008700273333275,
+    "reg_lambda": 10.03835239431377,
+    "gamma": 4.962368475537421,
+    "max_bin": 128
+  },
+  "alfa": 0.5,
+  "semillas": 10,
+  "nivel_usado": 0.19194487703307617,
+  "fuente_nivel": "PCC automático",
+  "nivel_pcc": 0.19194487703307617,
+  "corte": "2025-08-31",
+  "psi_score": 0.001018800333156426,
+  "huella_envio": "05499684719371b3",
+  "librerias": {
+    "python": "3.13.0",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.7.2"
+  }
+}

@@ -1,0 +1,20 @@
+,familia,PSI_2025-08_vs_2025-09,lectura
+T_PREV,1. Movimiento reciente,0.0002,estable
+DELTA_NROENT_TOT_RCC,1. Movimiento reciente,0.0008,estable
+DELTA_SALCAP_TOT_RCC,1. Movimiento reciente,0.0022,estable
+RATIOSALDO_RCC_3M,1. Movimiento reciente,0.0008,estable
+PROM_INC_RCC_ULT60M,2. Apetito de crédito (historia),0.0001,estable
+NRO_DESEMBOLSOS_ENT_ULT60M,2. Apetito de crédito (historia),0.0,estable
+MONTO_DESEMBOLSADO_ENT,2. Apetito de crédito (historia),0.0001,estable
+NROENT_DIR_CONSUMO_RCC_3M,3. Multibancarización y tarjetas,0.0005,estable
+MTOUSO_TARJETA_RCC,3. Multibancarización y tarjetas,0.0,estable
+SALCAP_TOT_RCC,4. Deuda,0.0002,estable
+CONSUMO_DEUDA,4. Deuda,0.0004,estable
+SALDO_CONVENIO_PROM_RCC_ULT12M,4. Deuda,0.0,estable
+CUOTAS_RESTANTES_APROX,5. Momento del crédito,0.0006,estable
+AVANCE_MONTO_MAX,5. Momento del crédito,0.0009,estable
+MESES_VIG_CREORI_MIN,5. Momento del crédito,0.0056,estable
+NRO_MESES_ACTIVO_ENT_ULT60M,6. Relación con el banco,0.0004,estable
+DIST_SOW_BORDE,6. Relación con el banco,0.0003,estable
+EDAD,7. Perfil del cliente,0.0001,estable
+ANTIGUEDAD_SF,7. Perfil del cliente,0.0001,estable

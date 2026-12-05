@@ -1,0 +1,18 @@
+Semillas [42, 43, 44] | candidatos ['B20@0.7', 'B20_APAL@0.7', 'B20_SIN_ING@0.7']
+  B20@0.7   (20 vars): normales 0.00765 | may→jun 0.01042 | jul→ago 0.00488 | shock 0.01831 | Gini 0.4588 | 58 s
+  B20_APAL@0.7 (20 vars): normales 0.00773 | may→jun 0.01045 | jul→ago 0.00500 | shock 0.01855 | Gini 0.4586 | 124 s
+  B20_SIN_ING@0.7 (19 vars): normales 0.00770 | may→jun 0.01043 | jul→ago 0.00497 | shock 0.01832 | Gini 0.4563 | 569 s
+
+       candidato  n_vars  MAE_05→06  gini_05→06  MAE_06→07  gini_06→07  MAE_07→08  gini_07→08  normales   shock  gini_prom
+        B20@0.7      20    0.01042     0.41939    0.01831     0.47473    0.00488     0.48215   0.00765 0.01831    0.45876
+   B20_APAL@0.7      20    0.01045     0.41744    0.01855     0.47279    0.00500     0.48566   0.00773 0.01855    0.45863
+B20_SIN_ING@0.7      19    0.01043     0.41584    0.01832     0.47075    0.00497     0.48246   0.00770 0.01832    0.45635
+Semillas [9000, 9001, 9002, 9003, 9004] | candidatos ['B20@0.7', 'B20_APAL@0.7', 'B20_SIN_ING@0.7']
+  B20@0.7   (20 vars): normales 0.00768 | may→jun 0.01045 | jul→ago 0.00490 | shock 0.01846 | Gini 0.4588 | 104 s
+  B20_APAL@0.7 (20 vars): normales 0.00772 | may→jun 0.01044 | jul→ago 0.00501 | shock 0.01855 | Gini 0.4584 | 603 s
+  B20_SIN_ING@0.7 (19 vars): normales 0.00766 | may→jun 0.01043 | jul→ago 0.00490 | shock 0.01834 | Gini 0.4568 | 704 s
+
+       candidato  n_vars  MAE_05→06  gini_05→06  MAE_06→07  gini_06→07  MAE_07→08  gini_07→08  normales   shock  gini_prom
+        B20@0.7      20    0.01045     0.41952    0.01846     0.47466    0.00490     0.48212   0.00768 0.01846    0.45877
+   B20_APAL@0.7      20    0.01044     0.41768    0.01855     0.47242    0.00501     0.48497   0.00772 0.01855    0.45835
+B20_SIN_ING@0.7      19    0.01043     0.41576    0.01834     0.47123    0.00490     0.48330   0.00766 0.01834    0.45676

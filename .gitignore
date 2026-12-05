@@ -1,0 +1,7 @@
+data/*.csv
+data/*.xlsx
+salida/
+salida_*/
+venv/
+__pycache__/
+*.pyc
