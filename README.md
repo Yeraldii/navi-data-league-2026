@@ -114,6 +114,10 @@ Vacía a propósito: los datos son de la competencia y no se redistribuyen. Ahí
 
 ### `notebooks/`: análisis y pruebas
 
+Son nuestro laboratorio. Se corrieron en Kaggle, en cadena (cada uno usa lo que guardó el anterior), y además de
+`requirements.txt` usan lightgbm y optuna. Quedan guardados con sus resultados para leerlos tal cual.
+**No hacen falta para reproducir el envío:** eso lo hace solo `src/modelo_b19.py`.
+
 | Notebook | Qué encontramos |
 |---|---|
 | `01_eda.ipynb` | Exploración: estructura de los datos, lectura del diccionario, reconstrucción de los 20 perfiles y tasas por mes |
