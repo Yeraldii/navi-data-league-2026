@@ -1,0 +1,191 @@
+openapi: 3.1.0
+info:
+  title: Api
+  version: 0.1.0
+  description: Radar de demanda
+servers:
+  - url: /api
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      responses:
+        "200":
+          description: Estado del servicio
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/HealthStatus" }
+  /perfiles:
+    get:
+      operationId: getPerfiles
+      responses:
+        "200":
+          description: Los veinte perfiles
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/Perfil" }
+  /clientes:
+    get:
+      operationId: getClientes
+      responses:
+        "200":
+          description: Clientes anonimizados
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/Cliente" }
+  /clientes/{id}:
+    get:
+      operationId: getCliente
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Cliente
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Cliente" }
+        "404": { description: Cliente no encontrado }
+  /validacion:
+    get:
+      operationId: getValidacion
+      responses:
+        "200":
+          description: Backtest
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Validacion" }
+  /meta:
+    get:
+      operationId: getMeta
+      responses:
+        "200":
+          description: Metadatos del modelo y procedencia
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/ModeloMeta" }
+  /simular:
+    post:
+      operationId: simular
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: "#/components/schemas/SimulacionInput" }
+      responses:
+        "200":
+          description: Predicción del modelo
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/SimulacionResultado" }
+        "503": { description: Modelo entrenado no disponible }
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      required: [status]
+      properties:
+        status: { type: string }
+    Perfil:
+      type: object
+      required: [id, fila, columna, tasa_estimada, rango, n_clientes, historico, alerta, bandera_riesgo, drivers, accion, flujos]
+      properties:
+        id: { type: string }
+        fila: { type: integer }
+        columna: { type: integer }
+        tasa_estimada: { type: number }
+        rango: { type: array, items: { type: number } }
+        n_clientes: { type: integer }
+        historico:
+          type: object
+          additionalProperties: { type: number }
+        alerta:
+          type: string
+          enum: [fuga, cambio_brusco, oportunidad, baja_confianza, ninguna]
+        bandera_riesgo: { type: boolean }
+        drivers: { type: array, items: { type: string } }
+        accion: { type: string }
+        flujos:
+          type: array
+          items: { $ref: "#/components/schemas/Flujo" }
+    Flujo:
+      type: object
+      required: [hacia, clientes]
+      properties:
+        hacia: { type: string }
+        clientes: { type: integer }
+    Cliente:
+      type: object
+      required: [id, perfil, prob_octubre, rango, razones, alerta, bandera_riesgo, confianza_seguimiento, fin_estimado_credito, accion, nivel_contacto, trayectoria, proyeccion]
+      properties:
+        id: { type: string }
+        perfil: { type: string }
+        prob_octubre: { type: number }
+        rango: { type: array, items: { type: number } }
+        razones: { type: array, items: { type: string } }
+        alerta: { type: string }
+        bandera_riesgo: { type: boolean }
+        confianza_seguimiento: { type: string }
+        meses_seguidos: { type: integer }
+        fin_estimado_credito: { type: [string, "null"] }
+        accion: { type: string }
+        nivel_contacto: { type: integer }
+        trayectoria:
+          type: array
+          items:
+            type: object
+            additionalProperties: true
+        proyeccion:
+          type: object
+          additionalProperties: true
+    Validacion:
+      type: object
+      required: [perfiles, error_medio_global, calibracion]
+      properties:
+        perfiles:
+          type: array
+          items:
+            type: object
+            additionalProperties: true
+        error_medio_global: { type: number }
+        calibracion:
+          type: array
+          items:
+            type: object
+            additionalProperties: true
+    ModeloMeta:
+      type: object
+      required: [features, sliders, rangos, nombres]
+      properties:
+        features: { type: array, items: { type: string } }
+        sliders: { type: array, items: { type: string } }
+        rangos:
+          type: object
+          additionalProperties:
+            type: array
+            items: { type: number }
+        nombres:
+          type: object
+          additionalProperties: { type: string }
+        datos_ejemplo: { type: boolean }
+        modelo_disponible: { type: boolean }
+    SimulacionInput:
+      type: object
+      required: [perfil, cambios]
+      properties:
+        perfil: { type: string }
+        cambios:
+          type: object
+          additionalProperties: { type: number }
+    SimulacionResultado:
+      type: object
+      required: [prob, base_prob]
+      properties:
+        prob: { type: number }
+        base_prob: { type: number }

@@ -1,0 +1,159 @@
+[
+  {
+    "pregunta": "¿Qué 3 perfiles priorizo este mes?",
+    "texto": "Priorizaría estos 3 por impacto (clientes × tasa):\n• P16: 29% · 4,498 clientes · fuga → Oferta de compra de deuda\n• P04: 22.7% · 5,072 clientes · oportunidad → Oferta de crédito preaprobado\n• P06: 25.2% · 4,378 clientes · fuga → Oferta de compra de deuda\nAntes de ofrecer, evaluar capacidad de pago; con bandera de riesgo: P04, P06.",
+    "fuentes": [
+      "listar_alertas()"
+    ],
+    "grafico": {
+      "tipo": "barras",
+      "series": [
+        {
+          "nombre": "Tasa oct",
+          "puntos": [
+            {
+              "x": "P16",
+              "y": 0.2896
+            },
+            {
+              "x": "P04",
+              "y": 0.227
+            },
+            {
+              "x": "P06",
+              "y": 0.2525
+            },
+            {
+              "x": "P09",
+              "y": 0.2095
+            },
+            {
+              "x": "P07",
+              "y": 0.2419
+            },
+            {
+              "x": "P11",
+              "y": 0.2686
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pregunta": "¿Por qué P16 está en fuga?",
+    "texto": "P16 (avance ≥65%, 0–25% de la deuda aquí): 29% de sus 4,498 clientes tomaría un crédito en octubre (entre 27.6% y 30.3%). Alerta: fuga.\nPor qué: Están cerca de terminar su crédito; Usan varias entidades y más tarjeta de crédito; Vienen activos: más clientes sacaron crédito o subieron su deuda el último mes.\nAcción: Oferta de compra de deuda.",
+    "fuentes": [
+      "ver_perfil(P16)"
+    ],
+    "grafico": {
+      "tipo": "linea",
+      "series": [
+        {
+          "nombre": "P16",
+          "puntos": [
+            {
+              "x": "Jun",
+              "y": 0.2834
+            },
+            {
+              "x": "Jul",
+              "y": 0.2629
+            },
+            {
+              "x": "Ago",
+              "y": 0.4002
+            },
+            {
+              "x": "Sep",
+              "y": 0.2841
+            },
+            {
+              "x": "Oct",
+              "y": 0.2896
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pregunta": "Compáralo con P11",
+    "texto": "P16: 29% (fuga) vs P11: 26.9% (fuga), diferencia de +2.1 pp.\nMayores diferencias del cliente típico: Meses de vigencia del crédito: 11.61 vs 7.71; Parte del préstamo ya pagada (%): 75.77 vs 47.99; Meses activo con el banco (5 años): 29.0 vs 23.0.",
+    "fuentes": [
+      "comparar_perfiles(P16, P11)"
+    ],
+    "grafico": {
+      "tipo": "linea",
+      "series": [
+        {
+          "nombre": "P16",
+          "puntos": [
+            {
+              "x": "Jun",
+              "y": 0.2834
+            },
+            {
+              "x": "Jul",
+              "y": 0.2629
+            },
+            {
+              "x": "Ago",
+              "y": 0.4002
+            },
+            {
+              "x": "Sep",
+              "y": 0.2841
+            },
+            {
+              "x": "Oct",
+              "y": 0.2896
+            }
+          ]
+        },
+        {
+          "nombre": "P11",
+          "puntos": [
+            {
+              "x": "Jun",
+              "y": 0.2433
+            },
+            {
+              "x": "Jul",
+              "y": 0.2558
+            },
+            {
+              "x": "Ago",
+              "y": 0.3875
+            },
+            {
+              "x": "Sep",
+              "y": 0.2753
+            },
+            {
+              "x": "Oct",
+              "y": 0.2686
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "pregunta": "Dame el briefing del lunes para el gerente",
+    "texto": "• Octubre: 19.9% de 68,248 clientes tomaría un crédito (≈13,581 desembolsos).\n• 8 perfiles en fuga (defender con compra de deuda) y 8 en oportunidad (preaprobados).\n• Primero: P16, P04, P06. Bandera de riesgo en P01, P02, P03, P04, P06, P11: solo con evaluación.\n• Confianza: en el backtest el error medio fue 0.49 pp por perfil.",
+    "fuentes": [
+      "listar_alertas()",
+      "resumen_validacion()"
+    ],
+    "grafico": null
+  },
+  {
+    "pregunta": "¿Qué tan confiables son las cifras?",
+    "texto": "Probamos el método prediciendo los desembolsos de septiembre con lo que se sabía a fines de agosto: error medio de 0.49 pp por perfil.\nMayor error en P13, P12, P11. Julio fue un mes atípico: el nivel del mes se ajusta y las cifras se dan con rango.",
+    "fuentes": [
+      "resumen_validacion()"
+    ],
+    "grafico": null
+  }
+]

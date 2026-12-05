@@ -7,7 +7,13 @@ clientes se agrupan en 20 perfiles, que salen de cruzar dos cosas: cuánto lleva
 y qué parte de su deuda total tienen en este banco (5 columnas). Para cada perfil estimamos **qué proporción de
 clientes recibirá al menos un desembolso de crédito de consumo en octubre, en cualquier entidad financiera**.
 
-**MVP:** https://radar-demanda.replit.app. Funciona en computadora y en celular.
+| | Dónde |
+|---|---|
+| **Modelo** (reproduce el envío de Kaggle) | [`src/`](src), con los pasos abajo |
+| **MVP publicado** | https://radar-demanda.replit.app. Funciona en computadora y en celular |
+| **Código del MVP** | [`mvp/`](mvp) |
+| **Presentación final** | [`presentacion/index.html`](presentacion/index.html) |
+| **Video demo (4 min)** | [`presentacion/navi_demo_4min_v2.mp4`](presentacion/navi_demo_4min_v2.mp4) |
 
 **Presentación final:** [`presentacion/index.html`](presentacion/index.html), con el video demo de 4 minutos en [`presentacion/navi_demo_4min_v2.mp4`](presentacion/navi_demo_4min_v2.mp4). Descarga la carpeta, abre `index.html` en el navegador, pulsa F para pantalla completa y usa las flechas para avanzar.
 
@@ -97,6 +103,8 @@ navi-data-league-2026/
 ├── src/               preparación, modelo y predicción
 ├── models/            nota sobre los modelos entrenados
 ├── resultados/        lo que da el código con los datos oficiales, para comparar
+├── mvp/               la web de NAVI: frontend, backend y sus datos
+├── presentacion/      el pitch final animado y el video demo de 4 minutos
 ├── requirements.txt   librerías y versiones exactas
 └── README.md          este archivo
 ```
@@ -133,6 +141,17 @@ Son nuestro laboratorio. Se corrieron en Kaggle, en cadena (cada uno usa lo que 
 No guardamos el modelo entrenado porque el envío promedia 10 semillas y se reentrena en unos 5 minutos con
 `src/modelo_b19.py`. Los hiperparámetros y las variables exactas quedan registrados en
 [`resultados/receta.json`](resultados/receta.json).
+
+### `mvp/`: la web de NAVI
+
+El código del MVP que está publicado en https://radar-demanda.replit.app:
+
+- **Frontend:** React, Vite y Tailwind, en `mvp/artifacts/radar-demanda/`.
+- **Backend:** FastAPI, en `mvp/artifacts/api-server/`.
+- **Agente:** usa Gemini y, si no hay conexión, responde con respuestas guardadas.
+
+Los datos que muestra salen de este mismo modelo: `mvp/scripts/exportar_b19.py` convierte la carpeta `salida/` en los
+archivos de `mvp/data/`. Cómo correrlo y cómo regenerar sus datos está en [`mvp/README.md`](mvp/README.md).
 
 ### `resultados/`
 

@@ -1,0 +1,195 @@
+{
+ "descripcion": "Probamos el método prediciendo los desembolsos de septiembre con lo que se sabía a fines de agosto",
+ "perfiles": [
+  {
+   "id": "P01",
+   "real": 0.246599,
+   "estimado": 0.245727,
+   "error": 0.000873
+  },
+  {
+   "id": "P02",
+   "real": 0.228405,
+   "estimado": 0.222134,
+   "error": 0.006271
+  },
+  {
+   "id": "P03",
+   "real": 0.222222,
+   "estimado": 0.2242,
+   "error": 0.001978
+  },
+  {
+   "id": "P04",
+   "real": 0.217527,
+   "estimado": 0.226342,
+   "error": 0.008815
+  },
+  {
+   "id": "P05",
+   "real": 0.092711,
+   "estimado": 0.089971,
+   "error": 0.00274
+  },
+  {
+   "id": "P06",
+   "real": 0.2481,
+   "estimado": 0.24883,
+   "error": 0.00073
+  },
+  {
+   "id": "P07",
+   "real": 0.240929,
+   "estimado": 0.23683,
+   "error": 0.004099
+  },
+  {
+   "id": "P08",
+   "real": 0.22637,
+   "estimado": 0.227303,
+   "error": 0.000932
+  },
+  {
+   "id": "P09",
+   "real": 0.204605,
+   "estimado": 0.206914,
+   "error": 0.002309
+  },
+  {
+   "id": "P10",
+   "real": 0.086149,
+   "estimado": 0.089692,
+   "error": 0.003542
+  },
+  {
+   "id": "P11",
+   "real": 0.275318,
+   "estimado": 0.264274,
+   "error": 0.011044
+  },
+  {
+   "id": "P12",
+   "real": 0.262084,
+   "estimado": 0.249751,
+   "error": 0.012333
+  },
+  {
+   "id": "P13",
+   "real": 0.208897,
+   "estimado": 0.225092,
+   "error": 0.016195
+  },
+  {
+   "id": "P14",
+   "real": 0.203259,
+   "estimado": 0.196234,
+   "error": 0.007025
+  },
+  {
+   "id": "P15",
+   "real": 0.09406,
+   "estimado": 0.094593,
+   "error": 0.000533
+  },
+  {
+   "id": "P16",
+   "real": 0.284063,
+   "estimado": 0.284528,
+   "error": 0.000465
+  },
+  {
+   "id": "P17",
+   "real": 0.263941,
+   "estimado": 0.255941,
+   "error": 0.007999
+  },
+  {
+   "id": "P18",
+   "real": 0.246497,
+   "estimado": 0.246704,
+   "error": 0.000207
+  },
+  {
+   "id": "P19",
+   "real": 0.202549,
+   "estimado": 0.211889,
+   "error": 0.009341
+  },
+  {
+   "id": "P20",
+   "real": 0.123269,
+   "estimado": 0.12254,
+   "error": 0.000729
+  }
+ ],
+ "error_medio_global": 0.004908,
+ "calibracion": [
+  {
+   "estimado": 0.046581,
+   "real": 0.035756
+  },
+  {
+   "estimado": 0.073855,
+   "real": 0.059699
+  },
+  {
+   "estimado": 0.097869,
+   "real": 0.089184
+  },
+  {
+   "estimado": 0.122749,
+   "real": 0.103765
+  },
+  {
+   "estimado": 0.149558,
+   "real": 0.147716
+  },
+  {
+   "estimado": 0.179975,
+   "real": 0.180704
+  },
+  {
+   "estimado": 0.215616,
+   "real": 0.204758
+  },
+  {
+   "estimado": 0.26136,
+   "real": 0.26653
+  },
+  {
+   "estimado": 0.327914,
+   "real": 0.343454
+  },
+  {
+   "estimado": 0.460903,
+   "real": 0.504816
+  }
+ ],
+ "folds": [
+  {
+   "validación": "2025-05→2025-06",
+   "gini": 0.415406,
+   "nivel_real": 0.182114,
+   "nivel_PCC": 0.181804,
+   "MAE_nivel_real": 0.010512,
+   "MAE_nivel_PCC": 0.010453
+  },
+  {
+   "validación": "2025-06→2025-07",
+   "gini": 0.471151,
+   "nivel_real": 0.283984,
+   "nivel_PCC": 0.182753,
+   "MAE_nivel_real": 0.018422,
+   "MAE_nivel_PCC": 0.111088
+  },
+  {
+   "validación": "2025-07→2025-08",
+   "gini": 0.482972,
+   "nivel_real": 0.193639,
+   "nivel_PCC": 0.191981,
+   "MAE_nivel_real": 0.004908,
+   "MAE_nivel_PCC": 0.00536
+  }
+ ],
+ "nota": "Backtest corte julio → corte agosto con el nivel real del mes (B-19, 3 semillas)."
+}

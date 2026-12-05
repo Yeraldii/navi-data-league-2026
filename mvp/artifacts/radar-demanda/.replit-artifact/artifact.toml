@@ -1,0 +1,33 @@
+kind = "web"
+previewPath = "/"
+title = "Radar de demanda"
+description = "Herramienta interna de inteligencia comercial para explorar 20 perfiles de demanda de crédito, alertas de fuga y oportunidades de octubre de 2025."
+version = "1.0.0"
+id = "artifacts/radar-demanda"
+router = "path"
+
+[[services]]
+name = "web"
+paths = ["/", "/api"]
+localPort = 19537
+
+[services.development]
+run = "pnpm --filter @workspace/radar-demanda run dev"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/radar-demanda", "run", "build"]
+
+[services.production.run]
+args = [".pythonlibs/bin/python", "artifacts/api-server/run.py"]
+
+[services.production.run.env]
+PORT = "19537"
+BASE_PATH = "/"
+NODE_ENV = "production"
+
+[services.production.health.startup]
+path = "/api/healthz"
+
+[services.env]
+PORT = "19537"
+BASE_PATH = "/"

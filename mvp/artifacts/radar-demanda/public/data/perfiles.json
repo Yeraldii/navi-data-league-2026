@@ -1,0 +1,2626 @@
+[
+  {
+    "id": "P01",
+    "fila": 0,
+    "columna": 0,
+    "tasa_estimada": 0.2517,
+    "rango": [
+      0.233473,
+      0.269927
+    ],
+    "n_clientes": 2178,
+    "historico": {
+      "may": 0.230423,
+      "jun": 0.220208,
+      "jul": 0.387228,
+      "ago": 0.246599,
+      "sep_est": 0.2517
+    },
+    "alerta": "fuga",
+    "bandera_riesgo": true,
+    "clientes_riesgo": 732,
+    "niveles": {
+      "alta": 569,
+      "media": 815,
+      "baja": 794,
+      "riesgo": 732,
+      "alta_riesgo": 240
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 20.68,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 3.48,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 2279.1,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 96970.46,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.4,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 24.16,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.55,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Usan varias entidades y más tarjeta de crédito",
+      "Tienen más deuda en el sistema",
+      "Vienen activos: más clientes sacaron crédito o subieron su deuda el último mes"
+    ],
+    "drivers_peso": [
+      0.205,
+      0.169,
+      0.119
+    ],
+    "accion": "Oferta de compra de deuda",
+    "flujos": [
+      {
+        "hacia": "P02",
+        "clientes": 13
+      },
+      {
+        "hacia": "P04",
+        "clientes": 2
+      },
+      {
+        "hacia": "P05",
+        "clientes": 2
+      },
+      {
+        "hacia": "P06",
+        "clientes": 602
+      },
+      {
+        "hacia": "P07",
+        "clientes": 6
+      },
+      {
+        "hacia": "P08",
+        "clientes": 1
+      },
+      {
+        "hacia": "P09",
+        "clientes": 1
+      },
+      {
+        "hacia": "P11",
+        "clientes": 7
+      },
+      {
+        "hacia": "P12",
+        "clientes": 1
+      },
+      {
+        "hacia": "P16",
+        "clientes": 10
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "fila": 0,
+    "columna": 1,
+    "tasa_estimada": 0.230226,
+    "rango": [
+      0.213147,
+      0.247305
+    ],
+    "n_clientes": 2334,
+    "historico": {
+      "may": 0.214432,
+      "jun": 0.195589,
+      "jul": 0.332366,
+      "ago": 0.228405,
+      "sep_est": 0.230226
+    },
+    "alerta": "fuga",
+    "bandera_riesgo": true,
+    "clientes_riesgo": 558,
+    "niveles": {
+      "alta": 578,
+      "media": 751,
+      "baja": 1005,
+      "riesgo": 558,
+      "alta_riesgo": 163
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 18.9,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 3.3,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 2142.83,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 71740.1,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.3,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 32.01,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.37,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Usan varias entidades y más tarjeta de crédito",
+      "Su crédito aún está lejos de terminar",
+      "Vienen activos: más clientes sacaron crédito o subieron su deuda el último mes"
+    ],
+    "drivers_peso": [
+      0.175,
+      -0.115,
+      0.093
+    ],
+    "accion": "Oferta de compra de deuda",
+    "flujos": [
+      {
+        "hacia": "P01",
+        "clientes": 53
+      },
+      {
+        "hacia": "P03",
+        "clientes": 29
+      },
+      {
+        "hacia": "P04",
+        "clientes": 3
+      },
+      {
+        "hacia": "P05",
+        "clientes": 2
+      },
+      {
+        "hacia": "P06",
+        "clientes": 29
+      },
+      {
+        "hacia": "P07",
+        "clientes": 471
+      },
+      {
+        "hacia": "P08",
+        "clientes": 14
+      },
+      {
+        "hacia": "P09",
+        "clientes": 1
+      },
+      {
+        "hacia": "P10",
+        "clientes": 2
+      },
+      {
+        "hacia": "P12",
+        "clientes": 5
+      },
+      {
+        "hacia": "P16",
+        "clientes": 2
+      },
+      {
+        "hacia": "P17",
+        "clientes": 8
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "fila": 0,
+    "columna": 2,
+    "tasa_estimada": 0.227375,
+    "rango": [
+      0.211432,
+      0.243318
+    ],
+    "n_clientes": 2655,
+    "historico": {
+      "may": 0.210899,
+      "jun": 0.208082,
+      "jul": 0.331881,
+      "ago": 0.222222,
+      "sep_est": 0.227375
+    },
+    "alerta": "oportunidad",
+    "bandera_riesgo": true,
+    "clientes_riesgo": 773,
+    "niveles": {
+      "alta": 579,
+      "media": 918,
+      "baja": 1158,
+      "riesgo": 773,
+      "alta_riesgo": 219
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 16.55,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 3.09,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 1842.6,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 62221.32,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.08,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 37.61,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.31,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Usan varias entidades y más tarjeta de crédito",
+      "Su crédito aún está lejos de terminar",
+      "Tienen más deuda en el sistema"
+    ],
+    "drivers_peso": [
+      0.136,
+      -0.116,
+      0.073
+    ],
+    "accion": "Oferta de crédito preaprobado",
+    "flujos": [
+      {
+        "hacia": "P01",
+        "clientes": 2
+      },
+      {
+        "hacia": "P02",
+        "clientes": 78
+      },
+      {
+        "hacia": "P04",
+        "clientes": 69
+      },
+      {
+        "hacia": "P05",
+        "clientes": 9
+      },
+      {
+        "hacia": "P07",
+        "clientes": 42
+      },
+      {
+        "hacia": "P08",
+        "clientes": 388
+      },
+      {
+        "hacia": "P09",
+        "clientes": 33
+      },
+      {
+        "hacia": "P10",
+        "clientes": 3
+      },
+      {
+        "hacia": "P12",
+        "clientes": 1
+      },
+      {
+        "hacia": "P13",
+        "clientes": 4
+      },
+      {
+        "hacia": "P18",
+        "clientes": 3
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "fila": 0,
+    "columna": 3,
+    "tasa_estimada": 0.227033,
+    "rango": [
+      0.215504,
+      0.238562
+    ],
+    "n_clientes": 5072,
+    "historico": {
+      "may": 0.217118,
+      "jun": 0.220943,
+      "jul": 0.333204,
+      "ago": 0.217527,
+      "sep_est": 0.227033
+    },
+    "alerta": "oportunidad",
+    "bandera_riesgo": true,
+    "clientes_riesgo": 1227,
+    "niveles": {
+      "alta": 1006,
+      "media": 1820,
+      "baja": 2246,
+      "riesgo": 1227,
+      "alta_riesgo": 392
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 15.74,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 2.68,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 884.04,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 54485.47,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 1.65,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 42.21,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.5,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Tienen más deuda en el sistema",
+      "Su crédito aún está lejos de terminar",
+      "Historial de pedir crédito con frecuencia"
+    ],
+    "drivers_peso": [
+      0.14,
+      -0.103,
+      0.055
+    ],
+    "accion": "Oferta de crédito preaprobado",
+    "flujos": [
+      {
+        "hacia": "P01",
+        "clientes": 2
+      },
+      {
+        "hacia": "P02",
+        "clientes": 20
+      },
+      {
+        "hacia": "P03",
+        "clientes": 135
+      },
+      {
+        "hacia": "P05",
+        "clientes": 201
+      },
+      {
+        "hacia": "P06",
+        "clientes": 2
+      },
+      {
+        "hacia": "P07",
+        "clientes": 12
+      },
+      {
+        "hacia": "P08",
+        "clientes": 51
+      },
+      {
+        "hacia": "P09",
+        "clientes": 544
+      },
+      {
+        "hacia": "P10",
+        "clientes": 51
+      },
+      {
+        "hacia": "P14",
+        "clientes": 2
+      },
+      {
+        "hacia": "P18",
+        "clientes": 1
+      },
+      {
+        "hacia": "P19",
+        "clientes": 1
+      },
+      {
+        "hacia": "P20",
+        "clientes": 2
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "fila": 0,
+    "columna": 4,
+    "tasa_estimada": 0.095399,
+    "rango": [
+      0.087285,
+      0.103513
+    ],
+    "n_clientes": 5036,
+    "historico": {
+      "may": 0.084331,
+      "jun": 0.093425,
+      "jul": 0.136531,
+      "ago": 0.092711,
+      "sep_est": 0.095399
+    },
+    "alerta": "ninguna",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 227,
+    "niveles": {
+      "alta": 161,
+      "media": 308,
+      "baja": 4567,
+      "riesgo": 227,
+      "alta_riesgo": 10
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 4.22,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 1.25,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 0.0,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 36384.47,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 0.59,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 38.99,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.03,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Concentran su deuda en pocas entidades y usan poca tarjeta",
+      "Piden crédito con poca frecuencia",
+      "Poco movimiento reciente en el sistema"
+    ],
+    "drivers_peso": [
+      -0.324,
+      -0.128,
+      -0.124
+    ],
+    "accion": "Mantener seguimiento",
+    "flujos": [
+      {
+        "hacia": "P01",
+        "clientes": 1
+      },
+      {
+        "hacia": "P02",
+        "clientes": 17
+      },
+      {
+        "hacia": "P03",
+        "clientes": 24
+      },
+      {
+        "hacia": "P04",
+        "clientes": 267
+      },
+      {
+        "hacia": "P06",
+        "clientes": 2
+      },
+      {
+        "hacia": "P07",
+        "clientes": 8
+      },
+      {
+        "hacia": "P08",
+        "clientes": 8
+      },
+      {
+        "hacia": "P09",
+        "clientes": 69
+      },
+      {
+        "hacia": "P10",
+        "clientes": 859
+      },
+      {
+        "hacia": "P15",
+        "clientes": 12
+      },
+      {
+        "hacia": "P16",
+        "clientes": 1
+      },
+      {
+        "hacia": "P18",
+        "clientes": 1
+      },
+      {
+        "hacia": "P20",
+        "clientes": 16
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "fila": 1,
+    "columna": 0,
+    "tasa_estimada": 0.252547,
+    "rango": [
+      0.239677,
+      0.265417
+    ],
+    "n_clientes": 4378,
+    "historico": {
+      "may": 0.237894,
+      "jun": 0.226968,
+      "jul": 0.373542,
+      "ago": 0.2481,
+      "sep_est": 0.252547
+    },
+    "alerta": "fuga",
+    "bandera_riesgo": true,
+    "clientes_riesgo": 852,
+    "niveles": {
+      "alta": 1095,
+      "media": 1741,
+      "baja": 1542,
+      "riesgo": 852,
+      "alta_riesgo": 318
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 18.55,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 3.38,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 1986.67,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 62838.54,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.5,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 12.05,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.19,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Usan varias entidades y más tarjeta de crédito",
+      "Tienen más deuda en el sistema",
+      "Relación larga y activa con el banco"
+    ],
+    "drivers_peso": [
+      0.21,
+      0.091,
+      0.09
+    ],
+    "accion": "Oferta de compra de deuda",
+    "flujos": [
+      {
+        "hacia": "P07",
+        "clientes": 32
+      },
+      {
+        "hacia": "P08",
+        "clientes": 2
+      },
+      {
+        "hacia": "P09",
+        "clientes": 3
+      },
+      {
+        "hacia": "P10",
+        "clientes": 3
+      },
+      {
+        "hacia": "P11",
+        "clientes": 966
+      },
+      {
+        "hacia": "P12",
+        "clientes": 12
+      },
+      {
+        "hacia": "P15",
+        "clientes": 1
+      },
+      {
+        "hacia": "P16",
+        "clientes": 11
+      },
+      {
+        "hacia": "P17",
+        "clientes": 1
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "fila": 1,
+    "columna": 1,
+    "tasa_estimada": 0.241856,
+    "rango": [
+      0.22768,
+      0.256032
+    ],
+    "n_clientes": 3505,
+    "historico": {
+      "may": 0.215041,
+      "jun": 0.215794,
+      "jul": 0.366277,
+      "ago": 0.240929,
+      "sep_est": 0.241856
+    },
+    "alerta": "fuga",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 379,
+    "niveles": {
+      "alta": 803,
+      "media": 1399,
+      "baja": 1303,
+      "riesgo": 379,
+      "alta_riesgo": 128
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 19.25,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 3.2,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 1649.92,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 38934.71,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.44,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 15.89,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.0,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Usan varias entidades y más tarjeta de crédito",
+      "Relación larga y activa con el banco",
+      "Vienen activos: más clientes sacaron crédito o subieron su deuda el último mes"
+    ],
+    "drivers_peso": [
+      0.2,
+      0.076,
+      0.073
+    ],
+    "accion": "Oferta de compra de deuda",
+    "flujos": [
+      {
+        "hacia": "P02",
+        "clientes": 1
+      },
+      {
+        "hacia": "P06",
+        "clientes": 153
+      },
+      {
+        "hacia": "P08",
+        "clientes": 87
+      },
+      {
+        "hacia": "P09",
+        "clientes": 7
+      },
+      {
+        "hacia": "P10",
+        "clientes": 2
+      },
+      {
+        "hacia": "P11",
+        "clientes": 64
+      },
+      {
+        "hacia": "P12",
+        "clientes": 566
+      },
+      {
+        "hacia": "P13",
+        "clientes": 30
+      },
+      {
+        "hacia": "P14",
+        "clientes": 3
+      },
+      {
+        "hacia": "P15",
+        "clientes": 3
+      },
+      {
+        "hacia": "P16",
+        "clientes": 1
+      },
+      {
+        "hacia": "P17",
+        "clientes": 5
+      },
+      {
+        "hacia": "P18",
+        "clientes": 1
+      },
+      {
+        "hacia": "P20",
+        "clientes": 1
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "fila": 1,
+    "columna": 2,
+    "tasa_estimada": 0.232531,
+    "rango": [
+      0.218159,
+      0.246903
+    ],
+    "n_clientes": 3319,
+    "historico": {
+      "may": 0.220012,
+      "jun": 0.204812,
+      "jul": 0.344898,
+      "ago": 0.22637,
+      "sep_est": 0.232531
+    },
+    "alerta": "oportunidad",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 329,
+    "niveles": {
+      "alta": 711,
+      "media": 1327,
+      "baja": 1281,
+      "riesgo": 329,
+      "alta_riesgo": 101
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 18.62,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 2.93,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 1146.58,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 31329.72,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.19,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 18.25,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.03,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Usan varias entidades y más tarjeta de crédito",
+      "Historial de pedir crédito con frecuencia",
+      "Vienen activos: más clientes sacaron crédito o subieron su deuda el último mes"
+    ],
+    "drivers_peso": [
+      0.145,
+      0.076,
+      0.074
+    ],
+    "accion": "Oferta de crédito preaprobado",
+    "flujos": [
+      {
+        "hacia": "P06",
+        "clientes": 22
+      },
+      {
+        "hacia": "P07",
+        "clientes": 220
+      },
+      {
+        "hacia": "P09",
+        "clientes": 137
+      },
+      {
+        "hacia": "P10",
+        "clientes": 17
+      },
+      {
+        "hacia": "P11",
+        "clientes": 12
+      },
+      {
+        "hacia": "P12",
+        "clientes": 86
+      },
+      {
+        "hacia": "P13",
+        "clientes": 449
+      },
+      {
+        "hacia": "P14",
+        "clientes": 43
+      },
+      {
+        "hacia": "P15",
+        "clientes": 20
+      },
+      {
+        "hacia": "P16",
+        "clientes": 1
+      },
+      {
+        "hacia": "P18",
+        "clientes": 1
+      },
+      {
+        "hacia": "P19",
+        "clientes": 1
+      }
+    ]
+  },
+  {
+    "id": "P09",
+    "fila": 1,
+    "columna": 3,
+    "tasa_estimada": 0.209511,
+    "rango": [
+      0.197294,
+      0.221728
+    ],
+    "n_clientes": 4263,
+    "historico": {
+      "may": 0.197974,
+      "jun": 0.200845,
+      "jul": 0.320471,
+      "ago": 0.204605,
+      "sep_est": 0.209511
+    },
+    "alerta": "oportunidad",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 227,
+    "niveles": {
+      "alta": 697,
+      "media": 1480,
+      "baja": 2086,
+      "riesgo": 227,
+      "alta_riesgo": 58
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 15.04,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 2.54,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 510.73,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 28817.23,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 1.81,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 20.06,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.09,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Su crédito aún está lejos de terminar",
+      "Historial de pedir crédito con frecuencia",
+      "Relación larga y activa con el banco"
+    ],
+    "drivers_peso": [
+      -0.083,
+      0.08,
+      0.057
+    ],
+    "accion": "Oferta de crédito preaprobado",
+    "flujos": [
+      {
+        "hacia": "P04",
+        "clientes": 2
+      },
+      {
+        "hacia": "P06",
+        "clientes": 18
+      },
+      {
+        "hacia": "P07",
+        "clientes": 44
+      },
+      {
+        "hacia": "P08",
+        "clientes": 235
+      },
+      {
+        "hacia": "P10",
+        "clientes": 218
+      },
+      {
+        "hacia": "P11",
+        "clientes": 6
+      },
+      {
+        "hacia": "P12",
+        "clientes": 12
+      },
+      {
+        "hacia": "P13",
+        "clientes": 72
+      },
+      {
+        "hacia": "P14",
+        "clientes": 477
+      },
+      {
+        "hacia": "P15",
+        "clientes": 80
+      },
+      {
+        "hacia": "P16",
+        "clientes": 2
+      },
+      {
+        "hacia": "P19",
+        "clientes": 3
+      },
+      {
+        "hacia": "P20",
+        "clientes": 2
+      }
+    ]
+  },
+  {
+    "id": "P10",
+    "fila": 1,
+    "columna": 4,
+    "tasa_estimada": 0.094203,
+    "rango": [
+      0.086987,
+      0.101419
+    ],
+    "n_clientes": 6296,
+    "historico": {
+      "may": 0.082182,
+      "jun": 0.09178,
+      "jul": 0.124198,
+      "ago": 0.086149,
+      "sep_est": 0.094203
+    },
+    "alerta": "ninguna",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 40,
+    "niveles": {
+      "alta": 255,
+      "media": 407,
+      "baja": 5634,
+      "riesgo": 40,
+      "alta_riesgo": 1
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 4.68,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 1.23,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 0.0,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 16524.87,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 0.85,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 17.36,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.7,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Concentran su deuda en pocas entidades y usan poca tarjeta",
+      "Poco movimiento reciente en el sistema",
+      "Relación corta o poco activa con el banco"
+    ],
+    "drivers_peso": [
+      -0.304,
+      -0.142,
+      -0.11
+    ],
+    "accion": "Mantener seguimiento",
+    "flujos": [
+      {
+        "hacia": "P06",
+        "clientes": 15
+      },
+      {
+        "hacia": "P07",
+        "clientes": 41
+      },
+      {
+        "hacia": "P08",
+        "clientes": 65
+      },
+      {
+        "hacia": "P09",
+        "clientes": 312
+      },
+      {
+        "hacia": "P11",
+        "clientes": 7
+      },
+      {
+        "hacia": "P12",
+        "clientes": 21
+      },
+      {
+        "hacia": "P13",
+        "clientes": 29
+      },
+      {
+        "hacia": "P14",
+        "clientes": 97
+      },
+      {
+        "hacia": "P15",
+        "clientes": 1300
+      },
+      {
+        "hacia": "P17",
+        "clientes": 1
+      },
+      {
+        "hacia": "P20",
+        "clientes": 14
+      }
+    ]
+  },
+  {
+    "id": "P11",
+    "fila": 2,
+    "columna": 0,
+    "tasa_estimada": 0.268596,
+    "rango": [
+      0.252881,
+      0.284311
+    ],
+    "n_clientes": 3056,
+    "historico": {
+      "may": 0.243341,
+      "jun": 0.255822,
+      "jul": 0.38754,
+      "ago": 0.275318,
+      "sep_est": 0.268596
+    },
+    "alerta": "fuga",
+    "bandera_riesgo": true,
+    "clientes_riesgo": 534,
+    "niveles": {
+      "alta": 816,
+      "media": 1274,
+      "baja": 966,
+      "riesgo": 534,
+      "alta_riesgo": 194
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 19.48,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 3.38,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 2174.44,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 56600.12,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.52,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 8.33,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 3.02,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Usan varias entidades y más tarjeta de crédito",
+      "Están cerca de terminar su crédito",
+      "Relación larga y activa con el banco"
+    ],
+    "drivers_peso": [
+      0.214,
+      0.07,
+      0.07
+    ],
+    "accion": "Oferta de compra de deuda",
+    "flujos": [
+      {
+        "hacia": "P06",
+        "clientes": 4
+      },
+      {
+        "hacia": "P12",
+        "clientes": 9
+      },
+      {
+        "hacia": "P16",
+        "clientes": 866
+      },
+      {
+        "hacia": "P17",
+        "clientes": 13
+      },
+      {
+        "hacia": "P18",
+        "clientes": 1
+      },
+      {
+        "hacia": "P19",
+        "clientes": 1
+      },
+      {
+        "hacia": "P20",
+        "clientes": 3
+      }
+    ]
+  },
+  {
+    "id": "P12",
+    "fila": 2,
+    "columna": 1,
+    "tasa_estimada": 0.257427,
+    "rango": [
+      0.239381,
+      0.275473
+    ],
+    "n_clientes": 2255,
+    "historico": {
+      "may": 0.225486,
+      "jun": 0.243205,
+      "jul": 0.383784,
+      "ago": 0.262084,
+      "sep_est": 0.257427
+    },
+    "alerta": "fuga",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 214,
+    "niveles": {
+      "alta": 592,
+      "media": 906,
+      "baja": 757,
+      "riesgo": 214,
+      "alta_riesgo": 91
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 18.89,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 3.16,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 1567.44,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 32985.66,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.44,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 11.04,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.83,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Usan varias entidades y más tarjeta de crédito",
+      "Vienen activos: más clientes sacaron crédito o subieron su deuda el último mes",
+      "Relación larga y activa con el banco"
+    ],
+    "drivers_peso": [
+      0.209,
+      0.071,
+      0.05
+    ],
+    "accion": "Oferta de compra de deuda",
+    "flujos": [
+      {
+        "hacia": "P06",
+        "clientes": 1
+      },
+      {
+        "hacia": "P11",
+        "clientes": 136
+      },
+      {
+        "hacia": "P13",
+        "clientes": 54
+      },
+      {
+        "hacia": "P14",
+        "clientes": 1
+      },
+      {
+        "hacia": "P15",
+        "clientes": 5
+      },
+      {
+        "hacia": "P16",
+        "clientes": 100
+      },
+      {
+        "hacia": "P17",
+        "clientes": 421
+      },
+      {
+        "hacia": "P18",
+        "clientes": 23
+      },
+      {
+        "hacia": "P19",
+        "clientes": 4
+      },
+      {
+        "hacia": "P20",
+        "clientes": 2
+      }
+    ]
+  },
+  {
+    "id": "P13",
+    "fila": 2,
+    "columna": 2,
+    "tasa_estimada": 0.224485,
+    "rango": [
+      0.206549,
+      0.242421
+    ],
+    "n_clientes": 2079,
+    "historico": {
+      "may": 0.211223,
+      "jun": 0.209143,
+      "jul": 0.338782,
+      "ago": 0.208897,
+      "sep_est": 0.224485
+    },
+    "alerta": "oportunidad",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 115,
+    "niveles": {
+      "alta": 414,
+      "media": 825,
+      "baja": 840,
+      "riesgo": 115,
+      "alta_riesgo": 43
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 14.77,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 2.82,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 968.98,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 26639.75,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.06,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 12.78,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.76,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Usan varias entidades y más tarjeta de crédito",
+      "Historial de pedir crédito con frecuencia",
+      "Relación larga y activa con el banco"
+    ],
+    "drivers_peso": [
+      0.111,
+      0.06,
+      0.041
+    ],
+    "accion": "Oferta de crédito preaprobado",
+    "flujos": [
+      {
+        "hacia": "P08",
+        "clientes": 2
+      },
+      {
+        "hacia": "P11",
+        "clientes": 14
+      },
+      {
+        "hacia": "P12",
+        "clientes": 149
+      },
+      {
+        "hacia": "P14",
+        "clientes": 70
+      },
+      {
+        "hacia": "P15",
+        "clientes": 9
+      },
+      {
+        "hacia": "P16",
+        "clientes": 13
+      },
+      {
+        "hacia": "P17",
+        "clientes": 96
+      },
+      {
+        "hacia": "P18",
+        "clientes": 310
+      },
+      {
+        "hacia": "P19",
+        "clientes": 36
+      },
+      {
+        "hacia": "P20",
+        "clientes": 12
+      }
+    ]
+  },
+  {
+    "id": "P14",
+    "fila": 2,
+    "columna": 3,
+    "tasa_estimada": 0.199567,
+    "rango": [
+      0.183176,
+      0.215958
+    ],
+    "n_clientes": 2284,
+    "historico": {
+      "may": 0.189504,
+      "jun": 0.167231,
+      "jul": 0.304309,
+      "ago": 0.203259,
+      "sep_est": 0.199567
+    },
+    "alerta": "oportunidad",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 86,
+    "niveles": {
+      "alta": 392,
+      "media": 735,
+      "baja": 1157,
+      "riesgo": 86,
+      "alta_riesgo": 27
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 13.48,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 2.52,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 449.79,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 24054.36,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 1.73,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 13.88,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.93,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Historial de pedir crédito con frecuencia",
+      "Su crédito aún está lejos de terminar",
+      "Relación larga y activa con el banco"
+    ],
+    "drivers_peso": [
+      0.074,
+      -0.032,
+      0.026
+    ],
+    "accion": "Oferta de crédito preaprobado",
+    "flujos": [
+      {
+        "hacia": "P04",
+        "clientes": 1
+      },
+      {
+        "hacia": "P09",
+        "clientes": 3
+      },
+      {
+        "hacia": "P11",
+        "clientes": 6
+      },
+      {
+        "hacia": "P12",
+        "clientes": 35
+      },
+      {
+        "hacia": "P13",
+        "clientes": 138
+      },
+      {
+        "hacia": "P15",
+        "clientes": 115
+      },
+      {
+        "hacia": "P16",
+        "clientes": 6
+      },
+      {
+        "hacia": "P17",
+        "clientes": 19
+      },
+      {
+        "hacia": "P18",
+        "clientes": 61
+      },
+      {
+        "hacia": "P19",
+        "clientes": 243
+      },
+      {
+        "hacia": "P20",
+        "clientes": 53
+      }
+    ]
+  },
+  {
+    "id": "P15",
+    "fila": 2,
+    "columna": 4,
+    "tasa_estimada": 0.100323,
+    "rango": [
+      0.091692,
+      0.108954
+    ],
+    "n_clientes": 4655,
+    "historico": {
+      "may": 0.096433,
+      "jun": 0.092111,
+      "jul": 0.125511,
+      "ago": 0.09406,
+      "sep_est": 0.100323
+    },
+    "alerta": "ninguna",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 15,
+    "niveles": {
+      "alta": 195,
+      "media": 564,
+      "baja": 3896,
+      "riesgo": 15,
+      "alta_riesgo": 0
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 4.09,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 1.24,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 0.0,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 11707.42,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 0.87,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 11.19,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.64,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Concentran su deuda en pocas entidades y usan poca tarjeta",
+      "Poco movimiento reciente en el sistema",
+      "Relación corta o poco activa con el banco"
+    ],
+    "drivers_peso": [
+      -0.311,
+      -0.148,
+      -0.132
+    ],
+    "accion": "Mantener seguimiento",
+    "flujos": [
+      {
+        "hacia": "P10",
+        "clientes": 3
+      },
+      {
+        "hacia": "P11",
+        "clientes": 14
+      },
+      {
+        "hacia": "P12",
+        "clientes": 20
+      },
+      {
+        "hacia": "P13",
+        "clientes": 39
+      },
+      {
+        "hacia": "P14",
+        "clientes": 152
+      },
+      {
+        "hacia": "P16",
+        "clientes": 20
+      },
+      {
+        "hacia": "P17",
+        "clientes": 15
+      },
+      {
+        "hacia": "P18",
+        "clientes": 26
+      },
+      {
+        "hacia": "P19",
+        "clientes": 47
+      },
+      {
+        "hacia": "P20",
+        "clientes": 1055
+      }
+    ]
+  },
+  {
+    "id": "P16",
+    "fila": 3,
+    "columna": 0,
+    "tasa_estimada": 0.28963,
+    "rango": [
+      0.276374,
+      0.302886
+    ],
+    "n_clientes": 4498,
+    "historico": {
+      "may": 0.283436,
+      "jun": 0.262948,
+      "jul": 0.400227,
+      "ago": 0.284063,
+      "sep_est": 0.28963
+    },
+    "alerta": "fuga",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 679,
+    "niveles": {
+      "alta": 1605,
+      "media": 1658,
+      "baja": 1235,
+      "riesgo": 679,
+      "alta_riesgo": 301
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 18.41,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 3.29,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 2173.2,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 44546.37,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.46,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 3.82,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.68,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Están cerca de terminar su crédito",
+      "Usan varias entidades y más tarjeta de crédito",
+      "Vienen activos: más clientes sacaron crédito o subieron su deuda el último mes"
+    ],
+    "drivers_peso": [
+      0.269,
+      0.208,
+      0.064
+    ],
+    "accion": "Oferta de compra de deuda",
+    "flujos": [
+      {
+        "hacia": "P06",
+        "clientes": 2
+      },
+      {
+        "hacia": "P11",
+        "clientes": 4
+      },
+      {
+        "hacia": "P17",
+        "clientes": 26
+      },
+      {
+        "hacia": "P18",
+        "clientes": 5
+      },
+      {
+        "hacia": "P19",
+        "clientes": 2
+      },
+      {
+        "hacia": "P20",
+        "clientes": 3
+      }
+    ]
+  },
+  {
+    "id": "P17",
+    "fila": 3,
+    "columna": 1,
+    "tasa_estimada": 0.262505,
+    "rango": [
+      0.244077,
+      0.280933
+    ],
+    "n_clientes": 2190,
+    "historico": {
+      "may": 0.236842,
+      "jun": 0.235376,
+      "jul": 0.359925,
+      "ago": 0.263941,
+      "sep_est": 0.262505
+    },
+    "alerta": "fuga",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 128,
+    "niveles": {
+      "alta": 708,
+      "media": 811,
+      "baja": 671,
+      "riesgo": 128,
+      "alta_riesgo": 69
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 16.7,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 2.99,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 1179.54,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 23383.98,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.28,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 5.43,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.69,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Están cerca de terminar su crédito",
+      "Usan varias entidades y más tarjeta de crédito",
+      "Historial de pedir crédito con frecuencia"
+    ],
+    "drivers_peso": [
+      0.176,
+      0.171,
+      0.068
+    ],
+    "accion": "Oferta de compra de deuda",
+    "flujos": [
+      {
+        "hacia": "P12",
+        "clientes": 4
+      },
+      {
+        "hacia": "P16",
+        "clientes": 325
+      },
+      {
+        "hacia": "P18",
+        "clientes": 49
+      },
+      {
+        "hacia": "P19",
+        "clientes": 8
+      },
+      {
+        "hacia": "P20",
+        "clientes": 8
+      }
+    ]
+  },
+  {
+    "id": "P18",
+    "fila": 3,
+    "columna": 2,
+    "tasa_estimada": 0.251238,
+    "rango": [
+      0.230195,
+      0.272281
+    ],
+    "n_clientes": 1632,
+    "historico": {
+      "may": 0.227273,
+      "jun": 0.234987,
+      "jul": 0.354017,
+      "ago": 0.246497,
+      "sep_est": 0.251238
+    },
+    "alerta": "oportunidad",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 61,
+    "niveles": {
+      "alta": 477,
+      "media": 642,
+      "baja": 513,
+      "riesgo": 61,
+      "alta_riesgo": 34
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 16.19,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 2.71,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 768.66,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 17724.45,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 2.03,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 5.81,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.67,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Están cerca de terminar su crédito",
+      "Usan varias entidades y más tarjeta de crédito",
+      "Historial de pedir crédito con frecuencia"
+    ],
+    "drivers_peso": [
+      0.14,
+      0.114,
+      0.087
+    ],
+    "accion": "Oferta de crédito preaprobado",
+    "flujos": [
+      {
+        "hacia": "P12",
+        "clientes": 1
+      },
+      {
+        "hacia": "P13",
+        "clientes": 2
+      },
+      {
+        "hacia": "P16",
+        "clientes": 43
+      },
+      {
+        "hacia": "P17",
+        "clientes": 218
+      },
+      {
+        "hacia": "P19",
+        "clientes": 63
+      },
+      {
+        "hacia": "P20",
+        "clientes": 41
+      }
+    ]
+  },
+  {
+    "id": "P19",
+    "fila": 3,
+    "columna": 3,
+    "tasa_estimada": 0.214355,
+    "rango": [
+      0.193573,
+      0.235137
+    ],
+    "n_clientes": 1498,
+    "historico": {
+      "may": 0.200727,
+      "jun": 0.211565,
+      "jul": 0.297315,
+      "ago": 0.202549,
+      "sep_est": 0.214355
+    },
+    "alerta": "oportunidad",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 44,
+    "niveles": {
+      "alta": 314,
+      "media": 498,
+      "baja": 686,
+      "riesgo": 44,
+      "alta_riesgo": 18
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 13.2,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 2.46,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 336.97,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 16600.33,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 1.75,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 6.33,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.68,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Están cerca de terminar su crédito",
+      "Historial de pedir crédito con frecuencia",
+      "Tienen menos deuda en el sistema"
+    ],
+    "drivers_peso": [
+      0.089,
+      0.073,
+      -0.067
+    ],
+    "accion": "Oferta de crédito preaprobado",
+    "flujos": [
+      {
+        "hacia": "P10",
+        "clientes": 2
+      },
+      {
+        "hacia": "P15",
+        "clientes": 1
+      },
+      {
+        "hacia": "P16",
+        "clientes": 20
+      },
+      {
+        "hacia": "P17",
+        "clientes": 51
+      },
+      {
+        "hacia": "P18",
+        "clientes": 155
+      },
+      {
+        "hacia": "P20",
+        "clientes": 145
+      }
+    ]
+  },
+  {
+    "id": "P20",
+    "fila": 3,
+    "columna": 4,
+    "tasa_estimada": 0.128172,
+    "rango": [
+      0.118966,
+      0.137378
+    ],
+    "n_clientes": 5065,
+    "historico": {
+      "may": 0.110936,
+      "jun": 0.128724,
+      "jul": 0.150761,
+      "ago": 0.123269,
+      "sep_est": 0.128172
+    },
+    "alerta": "ninguna",
+    "bandera_riesgo": false,
+    "clientes_riesgo": 18,
+    "niveles": {
+      "alta": 508,
+      "media": 1037,
+      "baja": 3520,
+      "riesgo": 18,
+      "alta_riesgo": 1
+    },
+    "comparativo": [
+      {
+        "variable": "T_PREV",
+        "nombre": "Activo último mes",
+        "formato": "por100",
+        "perfil": 3.98,
+        "total": 13.15
+      },
+      {
+        "variable": "NROENT_TOT_RCC",
+        "nombre": "Entidades con deuda",
+        "formato": "num",
+        "perfil": 1.26,
+        "total": 2.47
+      },
+      {
+        "variable": "MTOUSO_TARJETA_RCC",
+        "nombre": "Uso de tarjetas",
+        "formato": "soles",
+        "perfil": 0.0,
+        "total": 983.8
+      },
+      {
+        "variable": "SALCAP_TOT_RCC",
+        "nombre": "Deuda en el sistema",
+        "formato": "soles",
+        "perfil": 6613.9,
+        "total": 36585.64
+      },
+      {
+        "variable": "NROENT_DIR_CONSUMO_RCC_3M",
+        "nombre": "Entidades de consumo",
+        "formato": "num",
+        "perfil": 0.88,
+        "total": 1.75
+      },
+      {
+        "variable": "CUOTAS_RESTANTES_APROX",
+        "nombre": "Cuotas por pagar",
+        "formato": "num",
+        "perfil": 4.87,
+        "total": 17.95
+      },
+      {
+        "variable": "NRO_DESEMBOLSOS_ENT_ULT60M",
+        "nombre": "Créditos con el banco (5 años)",
+        "formato": "num",
+        "perfil": 2.44,
+        "total": 2.95
+      }
+    ],
+    "drivers": [
+      "Concentran su deuda en pocas entidades y usan poca tarjeta",
+      "Están cerca de terminar su crédito",
+      "Relación corta o poco activa con el banco"
+    ],
+    "drivers_peso": [
+      -0.315,
+      0.203,
+      -0.144
+    ],
+    "accion": "Mantener seguimiento",
+    "flujos": [
+      {
+        "hacia": "P10",
+        "clientes": 3
+      },
+      {
+        "hacia": "P11",
+        "clientes": 1
+      },
+      {
+        "hacia": "P15",
+        "clientes": 6
+      },
+      {
+        "hacia": "P16",
+        "clientes": 52
+      },
+      {
+        "hacia": "P17",
+        "clientes": 36
+      },
+      {
+        "hacia": "P18",
+        "clientes": 62
+      },
+      {
+        "hacia": "P19",
+        "clientes": 144
+      }
+    ]
+  }
+]

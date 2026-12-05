@@ -1,0 +1,127 @@
+{
+  "features": [
+    "T_PREV",
+    "DELTA_NROENT_TOT_RCC",
+    "DELTA_SALCAP_TOT_RCC",
+    "RATIOSALDO_RCC_3M",
+    "PROM_INC_RCC_ULT60M",
+    "NRO_DESEMBOLSOS_ENT_ULT60M",
+    "MONTO_DESEMBOLSADO_ENT",
+    "NROENT_DIR_CONSUMO_RCC_3M",
+    "MTOUSO_TARJETA_RCC",
+    "SALCAP_TOT_RCC",
+    "CONSUMO_DEUDA",
+    "SALDO_CONVENIO_PROM_RCC_ULT12M",
+    "CUOTAS_RESTANTES_APROX",
+    "AVANCE_MONTO_MAX",
+    "MESES_VIG_CREORI_MIN",
+    "NRO_MESES_ACTIVO_ENT_ULT60M",
+    "DIST_SOW_BORDE",
+    "EDAD",
+    "ANTIGUEDAD_SF"
+  ],
+  "sliders": [
+    "T_PREV",
+    "NROENT_DIR_CONSUMO_RCC_3M",
+    "MTOUSO_TARJETA_RCC",
+    "SALCAP_TOT_RCC",
+    "CUOTAS_RESTANTES_APROX",
+    "AVANCE_MONTO_MAX",
+    "NRO_DESEMBOLSOS_ENT_ULT60M"
+  ],
+  "rangos": {
+    "T_PREV": [
+      0.0,
+      1.0
+    ],
+    "NROENT_DIR_CONSUMO_RCC_3M": [
+      0.0,
+      5.0
+    ],
+    "MTOUSO_TARJETA_RCC": [
+      0.0,
+      15643.0
+    ],
+    "SALCAP_TOT_RCC": [
+      540.0,
+      222127.0
+    ],
+    "CUOTAS_RESTANTES_APROX": [
+      0.0,
+      69.0
+    ],
+    "AVANCE_MONTO_MAX": [
+      0.0,
+      95.0
+    ],
+    "NRO_DESEMBOLSOS_ENT_ULT60M": [
+      1.0,
+      11.0
+    ]
+  },
+  "nombres": {
+    "T_PREV": "Sacó un crédito el mes pasado (0 = no, 1 = sí)",
+    "DELTA_NROENT_TOT_RCC": "Cambio en n.º de entidades (último mes)",
+    "DELTA_SALCAP_TOT_RCC": "Cambio de su deuda total (último mes, S/)",
+    "RATIOSALDO_RCC_3M": "Variación de su saldo (3 meses)",
+    "PROM_INC_RCC_ULT60M": "Aumento promedio de su deuda (5 años, S/)",
+    "NRO_DESEMBOLSOS_ENT_ULT60M": "Créditos recibidos en el banco (5 años)",
+    "MONTO_DESEMBOLSADO_ENT": "Monto total prestado por el banco (S/)",
+    "NROENT_DIR_CONSUMO_RCC_3M": "Entidades con crédito de consumo",
+    "MTOUSO_TARJETA_RCC": "Uso de tarjetas de crédito (S/)",
+    "SALCAP_TOT_RCC": "Deuda total en el sistema (S/)",
+    "CONSUMO_DEUDA": "Peso del consumo en su deuda",
+    "SALDO_CONVENIO_PROM_RCC_ULT12M": "Deuda por convenio (S/)",
+    "CUOTAS_RESTANTES_APROX": "Cuotas que le faltan pagar",
+    "AVANCE_MONTO_MAX": "Parte del préstamo ya pagada (%)",
+    "MESES_VIG_CREORI_MIN": "Meses de vigencia del crédito",
+    "NRO_MESES_ACTIVO_ENT_ULT60M": "Meses activo con el banco (5 años)",
+    "DIST_SOW_BORDE": "Cercanía a cambiar de columna (pp)",
+    "EDAD": "Edad",
+    "ANTIGUEDAD_SF": "Antigüedad en el sistema (meses)"
+  },
+  "modelo": "B-19",
+  "familias": {
+    "1. Movimiento reciente": [
+      "T_PREV",
+      "DELTA_NROENT_TOT_RCC",
+      "DELTA_SALCAP_TOT_RCC",
+      "RATIOSALDO_RCC_3M"
+    ],
+    "2. Apetito de crédito (historia)": [
+      "PROM_INC_RCC_ULT60M",
+      "NRO_DESEMBOLSOS_ENT_ULT60M",
+      "MONTO_DESEMBOLSADO_ENT"
+    ],
+    "3. Multibancarización y tarjetas": [
+      "NROENT_DIR_CONSUMO_RCC_3M",
+      "MTOUSO_TARJETA_RCC"
+    ],
+    "4. Deuda": [
+      "SALCAP_TOT_RCC",
+      "CONSUMO_DEUDA",
+      "SALDO_CONVENIO_PROM_RCC_ULT12M"
+    ],
+    "5. Momento del crédito": [
+      "CUOTAS_RESTANTES_APROX",
+      "AVANCE_MONTO_MAX",
+      "MESES_VIG_CREORI_MIN"
+    ],
+    "6. Relación con el banco": [
+      "NRO_MESES_ACTIVO_ENT_ULT60M",
+      "DIST_SOW_BORDE"
+    ],
+    "7. Perfil del cliente": [
+      "EDAD",
+      "ANTIGUEDAD_SF"
+    ]
+  },
+  "nivel_octubre": 0.199,
+  "corte": "2025-09-30",
+  "umbral_apalancamiento": 24,
+  "clientes_total": 68248,
+  "clientes_riesgo_total": 7238,
+  "datos_ejemplo": false,
+  "archivos_ejemplo": [],
+  "modelo_disponible": true
+}
